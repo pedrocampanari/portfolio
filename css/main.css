@@ -167,7 +167,7 @@ h1, h2, h3, h4 { font-family: var(--font-display); line-height: 1.16; letter-spa
 .nav { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
 .brand { display: flex; align-items: center; gap: .65rem; font-family: var(--font-display); font-weight: 700; font-size: 1.05rem; }
 .brand-mark { width: 50px; height: 30px; flex: none; transition: transform .6s var(--ease); }
-.brand-word { width: 138px; height: 12px; }
+.brand-word { width: 161px; height: 14px; }
 .brand:hover .brand-mark { transform: translateX(3px); }
 .brand small { display: block; font-family: var(--font-body); font-weight: 500; font-size: .68rem; color: var(--muted); letter-spacing: .08em; margin-top: .35rem; line-height: 1.2; }
 
