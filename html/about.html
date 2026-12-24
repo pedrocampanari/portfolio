@@ -2,255 +2,200 @@
 <html lang="pt-BR">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../css/style.css">
-    <link rel="stylesheet" href="../css/style-secondary.css">
-    <link rel="stylesheet" href="../css/style-about.css">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
-
-    <title>Pedro Campanari - Sobre</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sobre | Pedro Campanari</title>
+  <meta name="description" content="Conheça Pedro Campanari: estudante de Engenharia de Computação no IFMS, campeão mundial de robótica e desenvolvedor de sistemas web, IA e IoT.">
+  <meta name="theme-color" content="#07060f">
+  <link rel="icon" href="../assets/logo-sm.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/main.css">
 </head>
 
 <body>
-    <header>
-        <div class="nav-stickly">
-            <nav class="container-xl pt-3 pb-3">
-                <div class="d-flex nav-box">
-                    <div class="nav-box-item">
-                        <a href="about.html" class="nav-link-lg">pedrocampanari</a>
-                        <span class="span-offset">|</span>
-                        <a href="about.html" class="nav-link-a-lg">developer</a>
-                    </div>
-                    <div class="nav-box-item">
-                        <a href="../index.html" class="nav-link"><span class="icon"><img
-                                    src="../assets/icons/home.png"></span>Home</a>
-                        <a href="about.html" class="nav-link"><span class="icon"><img
-                                    src="../assets/icons/info.png"></span>Sobre</a>
-                        <a href="projects.html" class="nav-link"><span class="icon"><img
-                                    src="../assets/icons/projects.png"></span>Projetos</a>
-                        <a href="tech.html" class="nav-link"><span class="icon"><img
-                                    src="../assets/icons/connection.png"></span>Tecnologias</a>
-                        <a href="contact.html" class="btn-contact-us">Contate-nos</a>
-                    </div>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <div class="progress" aria-hidden="true"></div>
 
-                </div>
-            </nav>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="../index.html" class="brand" aria-label="Pedro Campanari, início">
+        <img src="../assets/logo-sm.png" alt="" width="40" height="40">
+        <span>Pedro Campanari<small>Software &amp; Automação</small></span>
+      </a>
+      <nav class="nav-links" aria-label="Principal">
+        <a href="../index.html">Início</a>
+        <a href="services.html">Soluções</a>
+        <a href="projects.html">Projetos</a>
+        <a href="about.html" aria-current="page">Sobre</a>
+        <a href="contact.html">Contato</a>
+      </nav>
+      <a href="contact.html" class="btn btn-primary btn-sm nav-cta">Solicitar orçamento <svg class="i"><use href="../assets/icons.svg#arrow"/></svg></a>
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu"><span></span></button>
+    </div>
+  </header>
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Menu móvel">
+    <a href="../index.html">Início</a>
+    <a href="services.html">Soluções</a>
+    <a href="projects.html">Projetos</a>
+    <a href="about.html" aria-current="page">Sobre</a>
+    <a href="contact.html">Contato</a>
+    <a href="contact.html" class="btn btn-primary btn-block">Solicitar orçamento</a>
+  </nav>
+
+  <main id="conteudo">
+    <section class="page-hero">
+      <div class="bg-fx" aria-hidden="true"><div class="bg-grid"></div><div class="blob blob-1"></div><div class="blob blob-2"></div></div>
+      <div class="container hero-enter">
+        <p class="breadcrumbs"><a href="../index.html">Início</a> / Sobre</p>
+        <span class="eyebrow">Sobre mim</span>
+        <h1 class="display">Da robótica campeã mundial <span class="gradient-text">ao software do seu negócio</span></h1>
+        <p class="lead">Sou Pedro Campanari, estudante de Engenharia de Computação no IFMS (Três Lagoas, MS) e desenvolvedor de sistemas web, automações com IA e soluções embarcadas.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container split">
+        <div data-reveal="left">
+          <div class="photo-frame">
+            <img src="../assets/homeImages/foto2.webp" alt="Pedro Campanari com o troféu do Champion's Award na Austrália em 2023" width="953" height="1071" loading="lazy">
+            <div class="award"><span>🏆</span><span>Champion's Award<small>FLL Asia Pacific · 2023</small></span></div>
+          </div>
         </div>
-        <div class="banner-top-secondary">
-            <div class="container-xl">
-                <div class="d-flex banner-top-box pt-1 pb-1">
-                    <span class="span-banner-top-secondary ">SOBRE</span>
-                </div>
-            </div>
+        <div data-reveal="right">
+          <span class="eyebrow">Minha história</span>
+          <h2 class="h2" style="margin-block:.8rem 1rem">Resolver problemas difíceis é o que eu mais gosto de fazer</h2>
+          <p class="muted">Minha jornada começou nas competições de robótica. Em 2023, com a equipe <strong style="color:var(--text)">Eagles</strong>, do SESI de Osvaldo Cruz, conquistei o <strong class="text-gold">Champion's Award no FIRST LEGO League Asia Pacific Open Championship</strong>, na Austrália.</p>
+          <p class="muted" style="margin-top:1rem">Ali aprendi o que levo para cada projeto até hoje: entender o problema a fundo, prototipar rápido, testar muito e trabalhar em equipe com prazo apertado.</p>
+          <p class="muted" style="margin-top:1rem">Hoje desenvolvo desde plataformas web para instituições de saúde até agentes de IA integrados ao WhatsApp e firmware para hardware de baixo custo, sempre com foco em entregar algo que as pessoas realmente usem.</p>
+          <div class="hero-ctas" style="margin:2rem 0 0">
+            <a href="contact.html" class="btn btn-primary">Vamos trabalhar juntos <svg class="i"><use href="../assets/icons.svg#arrow"/></svg></a>
+            <a href="https://g1.globo.com/sp/presidente-prudente-regiao/noticia/2023/07/04/alunos-de-osvaldo-cruz-conquistam-dois-premios-em-campeonato-mundial-de-robotica-na-australia.ghtml" target="_blank" rel="noopener" class="btn btn-ghost">Ver reportagem <svg class="i"><use href="../assets/icons.svg#external"/></svg></a>
+          </div>
         </div>
-    </header>
-    <main>
-        <div class="background-2-section p-5">
-            <section class="container-fluid">
-                <div class="row">
+      </div>
+    </section>
 
-                    <div class="col-5 d-flex sect-row-col-2-galery">
-                        <img src="../assets/homeImages/foto2.jpg" width="500px" height="560px">
-                    </div>
-                    <div class="col-7 p-5">
-                        <h1 class="title-style-2">World champion in <span
-                                style="color: rgb(255, 230, 5);">Australia</span>🥇</h1>
-                        <p class="banner-top-description-2">Em 2023, tive a honra de ser campeão mundial de robótica no
-                            torneio Asia Pacific FLL Open Championship, realizado na Austrália, com a equipe Eagles,
-                            representando o SESI de Osvaldo Cruz. Foi uma conquista extraordinária, resultado de muito
-                            trabalho em equipe, inovação e paixão pela robótica. Nossa equipe enfrentou desafios
-                            incríveis, mas graças à nossa <span
-                                style="background-color: #07d200; font-weight:bold; padding:0 6px 0 6px;">DEDICAÇÃO E CRIATIVIDADE,</span> conseguimos
-                            <span style="background-color: #07d200; font-weight:bold; padding:0 6px 0 6px;"> ALCANÇAR O
-                                TOPO!</span>
-                        </p>
-                    </div>
-
-                </div>
-            </section>
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-head center" data-reveal>
+          <span class="eyebrow">Valores</span>
+          <h2 class="h2">O que você pode esperar de mim</h2>
         </div>
-        <section class="container pt-5">
-            <div class="row">
-                <div class="col">
-                    <p class="text-about pt-2 pb-2">Olá! Sou Pedro Campanari, desenvolvedor back-end apaixonado por criar soluções
-                        inovadoras e eficientes. Minha jornada na área da tecnologia começou nas competições de
-                        robótica, onde conquistei o título de Campeão Mundial em 2022, representando a escola SESI de
-                        Osvaldo Cruz. Essa experiência me proporcionou uma base sólida em programação e me impulsionou a
-                        aprofundar meus conhecimentos em desenvolvimento back-end.</p>
-                    <p class="text-about pt-2 pb-2">Com JavaScript como minha principal ferramenta, tenho me dedicado a criar
-                        sistemas robustos e escaláveis, sempre buscando aplicar os princípios do Clean Code. Minhas
-                        habilidades incluem [como Node.js, frameworks, bancos de dados, etc.].</p>
-                    <p class="text-about pt-2 pb-2">Acredito que minha experiência em competições de alto nível, combinada com
-                        minha paixão por resolver problemas complexos, me permite entregar projetos de alta qualidade e
-                        contribuir significativamente para o sucesso de qualquer equipe."</p>
-
-                </div>
-            </div>
-        </section>
-        <section class="container pt-5 pb-5">
-            <div class="row">
-                <div class="col">
-                    <h3 class="title-about pt-2 pb-2">Formação</h3>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col">
-                    <ul class="list-group">
-                        <li class="list-group-item">
-                            <div class="container-fluid">
-                                <div class="row">
-                                    <div class="col-3">
-                                        <img src="https://imgs.search.brave.com/j0mwjXCcd1MTRqVerjhZmE0x4Pr0uDEn0nEnPM7ZMXQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9sb2dv/ZG93bmxvYWQub3Jn/L3dwLWNvbnRlbnQv/dXBsb2Fkcy8yMDE5/LzA4L3NlbmFpLWxv/Z28ucG5n" class="img-tech" alt="Multimídia Logo">
-                                    </div>
-                                    <div class="col-9">
-                                        <h2 class="title-style-3">Multimídia</h2>
-                                        <p class="p-tech">
-                                            Escola SESI de Osvaldo Cruz. Início: janeiro/2023. Finaliza: dezembro/2024.
-                                        </p>
-                                    </div>
-                                </div>
-                            </div>
-                        </li>
-                        
-                        <li class="list-group-item">
-                            <div class="container-fluid">
-                                <div class="row">
-                                    <div class="col-3">
-                                        <img src="https://imgs.search.brave.com/j0mwjXCcd1MTRqVerjhZmE0x4Pr0uDEn0nEnPM7ZMXQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9sb2dv/ZG93bmxvYWQub3Jn/L3dwLWNvbnRlbnQv/dXBsb2Fkcy8yMDE5/LzA4L3NlbmFpLWxv/Z28ucG5n" class="img-tech" alt="Desenvolvimento de Sistemas Logo">
-                                    </div>
-                                    <div class="col-9">
-                                        <h2 class="title-style-3">Desenvolvimento de Sistemas</h2>
-                                        <p class="p-tech">
-                                            Escola SESI de Osvaldo Cruz. Início: janeiro/2023. Finaliza: dezembro/2024.
-                                        </p>
-                                    </div>
-                                </div>
-                            </div>
-                        </li>
-                        
-                        <li class="list-group-item">
-                            <div class="container-fluid">
-                                <div class="row">
-                                    <div class="col-3">
-                                        <img src="https://onebitcode.com/assets/pro/img/logo.png" class="img-tech" alt="Curso Javascript Fullstack Logo">
-                                    </div>
-                                    <div class="col-9">
-                                        <h2 class="title-style-3">Curso Javascript Fullstack</h2>
-                                        <p class="p-tech">
-                                            Onebitcode. Carga horária: 80 horas.
-                                        </p>
-                                    </div>
-                                </div>
-                            </div>
-                        </li>
-                        
-                        <li class="list-group-item">
-                            <div class="container-fluid">
-                                <div class="row">
-                                    <div class="col-3">
-                                        <img src="https://www.cursoemvideo.com/wp-content/uploads/2019/08/cursoemvideo-logo.png" class="img-tech" alt="Curso Javascript Logo">
-                                    </div>
-                                    <div class="col-9">
-                                        <h2 class="title-style-3">Curso Javascript</h2>
-                                        <p class="p-tech">
-                                            Curso em vídeo. Carga horária: 40 horas.
-                                        </p>
-                                    </div>
-                                </div>
-                            </div>
-                        </li>
-                        
-                        <li class="list-group-item">
-                            <div class="container-fluid">
-                                <div class="row">
-                                    <div class="col-3">
-                                        <img src="https://imgs.search.brave.com/S_DwXzx9k3Abaf_TktnUO7kb9zyUjyzXToIICZWFpiM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly96ZW5w/cm9zcGVjdC1wcm9k/dWN0aW9uLnMzLmFt/YXpvbmF3cy5jb20v/dXBsb2Fkcy9waWN0/dXJlcy82NGFmODRl/Njg5MGQ1YzAwMDFm/NzZmMTkvcGljdHVy/ZQ" class="img-tech" alt="Intensivão de Cibersegurança Logo">
-                                    </div>
-                                    <div class="col-9">
-                                        <h2 class="title-style-3">Intensivão de Cibersegurança - TDI</h2>
-                                        <p class="p-tech">
-                                            Técnicas de invasão. Carga horária: 12 horas.
-                                        </p>
-                                    </div>
-                                </div>
-                            </div>
-                        </li>
-                        
-                        <li class="list-group-item">
-                            <div class="container-fluid">
-                                <div class="row">
-                                    <div class="col-3">
-                                        <img src="../assets/thumbnail/escola-da-nuvem.jpg" class="img-tech" alt="AWS Cloud Practitioner Logo">
-                                    </div>
-                                    <div class="col-9">
-                                        <h2 class="title-style-3">AWS Cloud Practitioner</h2>
-                                        <p class="p-tech">
-                                            Escola da nuvem. Carga horária: 60 horas.
-                                        </p>
-                                    </div>
-                                </div>
-                            </div>
-                        </li>
-                        
-                    </ul>
-
-                </div>
-            </div>
-        </section>
-        
-    </main>
-
-    <footer class="">
-        <div class="container">
-            <div class="row">
-                <div class="col">
-                    <a href="../index.html" class="nav-link-lg-2">pedrocampanari <span class="span-offset">|</span>
-                        developer</a>
-                </div>
-                <div class="col">
-                    <div class="footer-menu">
-                        <a href="../html/about.html">Sobre</a>
-                        <a href="../html/projects.html">Projetos</a>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="footer-menu">
-                        <a href="../html/services.html">Serviços</a>
-                        <a href="../html/contact.html">Contate-nos</a>
-
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="footer-menu-social">
-                        <a href="https://instagram.com/pedrocampanari01" target="_blank"><img width="40rem"
-                                src="../assets/icons/instagram.png"></a>
-                        <a href="https://facebook.com/" target="_blank"><img width="40rem"
-                                src="../assets/icons/facebook.png"></a>
-                        <a href="https://linkedin.com/" target="_blank"><img width="40rem"
-                                src="../assets/icons/linkedin.png"></a>
-                    </div>
-                </div>
-            </div>
-            <div class="row">
-                <p class="pt-5" style="text-align: center; color: aliceblue; font-weight: 500;">TODOS OS DIREITOS
-                    RESERVADOS! &copy; pedrocampanari</p>
-            </div>
+        <div class="grid grid-3" data-stagger="0.1">
+          <article class="card"><div class="icon-box"><svg class="i"><use href="../assets/icons.svg#message"/></svg></div><h3 class="h3" style="margin-bottom:.5rem">Comunicação clara</h3><p class="muted">Explico decisões técnicas sem jargão e mantenho você atualizado em cada etapa.</p></article>
+          <article class="card"><div class="icon-box"><svg class="i"><use href="../assets/icons.svg#shield"/></svg></div><h3 class="h3" style="margin-bottom:.5rem">Segurança desde o início</h3><p class="muted">Autenticação forte, dados protegidos e boas práticas de infraestrutura por padrão.</p></article>
+          <article class="card"><div class="icon-box"><svg class="i"><use href="../assets/icons.svg#book"/></svg></div><h3 class="h3" style="margin-bottom:.5rem">Tudo documentado</h3><p class="muted">Código organizado e documentação para que o projeto continue vivo depois da entrega.</p></article>
         </div>
-    </footer>
+      </div>
+    </section>
 
+    <section class="section" id="trajetoria">
+      <div class="container split">
+        <div data-reveal="left">
+          <span class="eyebrow">Trajetória</span>
+          <h2 class="h2" style="margin-block:.8rem 2rem">Formação e conquistas</h2>
+          <div class="timeline" data-stagger="0.08">
+            <div class="tl-item"><span class="when">Atual</span><h3>Engenharia de Computação</h3><p>IFMS, Campus Três Lagoas.</p></div>
+            <div class="tl-item"><span class="when">2023</span><h3>Campeão mundial de robótica</h3><p>Champion's Award, FIRST LEGO League Asia Pacific Open Championship (Austrália).</p></div>
+            <div class="tl-item"><span class="when">2023 a 2024</span><h3>Técnico em Desenvolvimento de Sistemas e Multimídia</h3><p>Escola SESI de Osvaldo Cruz.</p></div>
+            <div class="tl-item"><span class="when">Robótica</span><h3>OBR e hackathons</h3><p>Competições de robótica e maratonas de programação com a equipe Eagles.</p></div>
+          </div>
+        </div>
+        <div data-reveal="right">
+          <span class="eyebrow">Certificações</span>
+          <h2 class="h2" style="margin-block:.8rem 2rem">Cursos</h2>
+          <div class="grid" data-stagger="0.08">
+            <div class="contact-item"><span class="icon-box"><svg class="i"><use href="../assets/icons.svg#cloud"/></svg></span><span><strong>AWS Cloud Practitioner</strong><small>Escola da Nuvem · 60 h</small></span></div>
+            <div class="contact-item"><span class="icon-box"><svg class="i"><use href="../assets/icons.svg#code"/></svg></span><span><strong>JavaScript Fullstack</strong><small>OneBitCode · 80 h</small></span></div>
+            <div class="contact-item"><span class="icon-box"><svg class="i"><use href="../assets/icons.svg#code"/></svg></span><span><strong>JavaScript</strong><small>Curso em Vídeo · 40 h</small></span></div>
+            <div class="contact-item"><span class="icon-box"><svg class="i"><use href="../assets/icons.svg#lock"/></svg></span><span><strong>Intensivão de Cibersegurança</strong><small>TDI, técnicas de invasão · 12 h</small></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-    <script src="../js/script.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
-        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
-        crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js"
-        integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy"
-        crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
-        crossorigin="anonymous"></script>
+    <section class="section section--alt" id="stack">
+      <div class="container">
+        <div class="section-head center" data-reveal>
+          <span class="eyebrow">Stack</span>
+          <h2 class="h2">Ferramentas que uso <span class="gradient-text">em produção</span></h2>
+          <p class="lead">Escolho a tecnologia pelo problema, não o contrário.</p>
+        </div>
+        <div class="grid grid-3" data-stagger="0.08">
+          <article class="card stack-group"><h3><svg class="i"><use href="../assets/icons.svg#server"/></svg>Backend e APIs</h3><div class="tag-row"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">PHP / Laravel</span><span class="tag">Rust</span><span class="tag">REST</span><span class="tag">JWT / 2FA</span></div></article>
+          <article class="card stack-group"><h3><svg class="i"><use href="../assets/icons.svg#code"/></svg>Frontend e apps</h3><div class="tag-row"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">JavaScript</span><span class="tag">HTML / CSS</span><span class="tag">Tailwind</span><span class="tag">Bootstrap</span><span class="tag">Electron</span><span class="tag">Vite</span></div></article>
+          <article class="card stack-group"><h3><svg class="i"><use href="../assets/icons.svg#database"/></svg>Dados e cloud</h3><div class="tag-row"><span class="tag">PostgreSQL</span><span class="tag">MySQL</span><span class="tag">MongoDB</span><span class="tag">SQLite</span><span class="tag">Supabase</span><span class="tag">Docker</span><span class="tag">AWS</span><span class="tag">Linux / VPS</span><span class="tag">Git</span></div></article>
+          <article class="card stack-group"><h3><svg class="i"><use href="../assets/icons.svg#bot"/></svg>IA e automação</h3><div class="tag-row"><span class="tag">Claude / LLMs</span><span class="tag">MCP</span><span class="tag">Agentes</span><span class="tag">Twilio / WhatsApp</span><span class="tag">Google APIs</span><span class="tag">Power BI</span><span class="tag">Scripts SSH</span></div></article>
+          <article class="card stack-group"><h3><svg class="i"><use href="../assets/icons.svg#chip"/></svg>Embarcados</h3><div class="tag-row"><span class="tag">C</span><span class="tag">C++</span><span class="tag">Arduino</span><span class="tag">ESP32</span><span class="tag">Raylib</span><span class="tag">Armbian</span><span class="tag">CMake</span></div></article>
+          <article class="card stack-group"><h3><svg class="i"><use href="../assets/icons.svg#palette"/></svg>Design</h3><div class="tag-row"><span class="tag">Photoshop</span><span class="tag">Illustrator</span><span class="tag">Animate</span><span class="tag">Adobe XD</span><span class="tag">UI responsiva</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta-band" data-reveal="zoom">
+          <span class="eyebrow">Vamos conversar</span>
+          <h2 class="h2">Pronto para colocar <span class="gradient-text">sua ideia em produção?</span></h2>
+          <p class="lead">O primeiro passo é uma conversa rápida e sem compromisso.</p>
+          <div class="hero-ctas">
+            <a href="contact.html" class="btn btn-primary">Falar com o Pedro <svg class="i"><use href="../assets/icons.svg#arrow"/></svg></a>
+            <a href="projects.html" class="btn btn-ghost">Ver projetos</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a href="../index.html" class="brand"><img src="../assets/logo-sm.png" alt="" width="40" height="40"><span>Pedro Campanari<small>Software &amp; Automação</small></span></a>
+          <p>Sistemas web, automação com IA e IoT sob medida para empresas e instituições que querem crescer com tecnologia.</p>
+          <div class="socials">
+            <a href="https://github.com/pedrocampanari" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i"><use href="../assets/icons.svg#github"/></svg></a>
+            <a href="https://instagram.com/phcampanari" target="_blank" rel="noopener" aria-label="Instagram"><svg class="i"><use href="../assets/icons.svg#instagram"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="../index.html">Início</a></li>
+            <li><a href="projects.html">Projetos</a></li>
+            <li><a href="about.html">Sobre</a></li>
+            <li><a href="contact.html">Contato</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Soluções</h4>
+          <ul>
+            <li><a href="services.html#web">Sistemas web</a></li>
+            <li><a href="services.html#ia">Agentes de IA</a></li>
+            <li><a href="services.html#iot">IoT e embarcados</a></li>
+            <li><a href="services.html#sites">Sites e landing pages</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contato</h4>
+          <ul>
+            <li><a href="contact.html">Solicitar orçamento</a></li>
+            <li data-contact-optional><a href="#" data-whatsapp>WhatsApp</a></li>
+            <li data-contact-optional><a href="#" data-email><span data-email-text>E-mail</span></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Pedro Campanari. Todos os direitos reservados.</span>
+        <span>Feito à mão com HTML, CSS e JavaScript.</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" aria-label="Voltar ao topo"><svg class="i"><use href="../assets/icons.svg#arrow-up"/></svg></button>
+  <script src="../js/main.js"></script>
 </body>
 
 </html>

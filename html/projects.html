@@ -2,245 +2,351 @@
 <html lang="pt-BR">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../css/style.css">
-    <link rel="stylesheet" href="../css/style-secondary.css">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
-
-    <title>Pedro Campanari - Projetos</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projetos e cases | Pedro Campanari</title>
+  <meta name="description" content="Cases e projetos de Pedro Campanari: sistemas web, agentes de IA, automações, IoT, sites e engenharia de software.">
+  <meta name="theme-color" content="#07060f">
+  <link rel="icon" href="../assets/logo-sm.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/main.css">
 </head>
 
 <body>
-    <header>
-        <div class="nav-stickly">
-            <nav class="container-xl pt-3 pb-3">
-                <div class="d-flex nav-box">
-                    <div class="nav-box-item">
-                        <a href="about.html" class="nav-link-lg">pedrocampanari</a>
-                        <span class="span-offset">|</span>
-                        <a href="about.html" class="nav-link-a-lg">developer</a>
-                    </div>
-                    <div class="nav-box-item">
-                        <a href="../index.html" class="nav-link"><span class="icon"><img
-                                    src="../assets/icons/home.png"></span>Home</a>
-                        <a href="about.html" class="nav-link"><span class="icon"><img
-                                    src="../assets/icons/info.png"></span>Sobre</a>
-                        <a href="projects.html" class="nav-link"><span class="icon"><img
-                                    src="../assets/icons/projects.png"></span>Projetos</a>
-                        <a href="tech.html" class="nav-link"><span class="icon"><img
-                                    src="../assets/icons/connection.png"></span>Tecnologias</a>
-                        <a href="contact.html" class="btn-contact-us">Contate-nos</a>
-                    </div>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <div class="progress" aria-hidden="true"></div>
 
-                </div>
-            </nav>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="../index.html" class="brand" aria-label="Pedro Campanari, início">
+        <img src="../assets/logo-sm.png" alt="" width="40" height="40">
+        <span>Pedro Campanari<small>Software &amp; Automação</small></span>
+      </a>
+      <nav class="nav-links" aria-label="Principal">
+        <a href="../index.html">Início</a>
+        <a href="services.html">Soluções</a>
+        <a href="projects.html" aria-current="page">Projetos</a>
+        <a href="about.html">Sobre</a>
+        <a href="contact.html">Contato</a>
+      </nav>
+      <a href="contact.html" class="btn btn-primary btn-sm nav-cta">Solicitar orçamento <svg class="i"><use href="../assets/icons.svg#arrow"/></svg></a>
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu"><span></span></button>
+    </div>
+  </header>
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Menu móvel">
+    <a href="../index.html">Início</a>
+    <a href="services.html">Soluções</a>
+    <a href="projects.html" aria-current="page">Projetos</a>
+    <a href="about.html">Sobre</a>
+    <a href="contact.html">Contato</a>
+    <a href="contact.html" class="btn btn-primary btn-block">Solicitar orçamento</a>
+  </nav>
+
+  <main id="conteudo">
+    <section class="page-hero">
+      <div class="bg-fx" aria-hidden="true"><div class="bg-grid"></div><div class="blob blob-1"></div><div class="blob blob-2"></div></div>
+      <div class="container hero-enter">
+        <p class="breadcrumbs"><a href="../index.html">Início</a> / Projetos</p>
+        <span class="eyebrow">Portfólio</span>
+        <h1 class="display">Projetos que <span class="gradient-text">já estão funcionando</span></h1>
+        <p class="lead">De plataformas para instituições a firmware para hardware de baixo custo. Projetos de clientes ficam privados por confidencialidade, mas posso apresentá-los em uma conversa.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="filters" role="toolbar" aria-label="Filtrar projetos" data-reveal>
+          <button class="filter-btn active" data-filter="all" aria-pressed="true">Todos</button>
+          <button class="filter-btn" data-filter="web" aria-pressed="false">Sistemas web</button>
+          <button class="filter-btn" data-filter="ia" aria-pressed="false">IA &amp; Automação</button>
+          <button class="filter-btn" data-filter="iot" aria-pressed="false">IoT &amp; Embarcados</button>
+          <button class="filter-btn" data-filter="sites" aria-pressed="false">Sites</button>
+          <button class="filter-btn" data-filter="eng" aria-pressed="false">Engenharia</button>
         </div>
-        <div class="banner-top-secondary">
-            <div class="container-xl">
-                <div class="d-flex banner-top-box pt-1 pb-1">
-                    <span class="span-banner-top-secondary ">Projetos</span>
-                </div>
+
+        <div class="grid grid-3" data-stagger="0.05">
+          <article class="card case-card project-item" data-category="web">
+            <div class="case-media case-media--art art-violet"><span class="case-badge">Sistema web</span><span class="art-icon"><svg class="i"><use href="../assets/icons.svg#certificate"/></svg></span></div>
+            <div class="case-body">
+              <h3>Plataforma de certificados</h3>
+              <p>Emissão, envio e validação de certificados de treinamentos de um instituto de saúde, com PDF, QR Code, assinatura eletrônica e 2FA.</p>
+              <div class="tag-row"><span class="tag">Laravel</span><span class="tag">React</span><span class="tag">MySQL</span></div>
+              <div class="case-links"><span class="tag">Projeto privado · demo sob consulta</span></div>
             </div>
+          </article>
+          <article class="card case-card project-item" data-category="web">
+            <div class="case-media case-media--art art-blue"><span class="case-badge">Sistema web</span><span class="art-icon"><svg class="i"><use href="../assets/icons.svg#globe"/></svg></span></div>
+            <div class="case-body">
+              <h3>Portal institucional com painel</h3>
+              <p>Site de um comitê de ética em pesquisa com painel administrativo para documentos, atas, comunicados, eventos e FAQ.</p>
+              <div class="tag-row"><span class="tag">React 19</span><span class="tag">Laravel 12</span><span class="tag">Tailwind</span></div>
+              <div class="case-links"><span class="tag">Projeto privado · demo sob consulta</span></div>
+            </div>
+          </article>
+          <article class="card case-card project-item" data-category="web">
+            <div class="case-media"><span class="case-badge">Saúde · Mapa</span><img src="../assets/thumbnail/healthygo.webp" alt="Tela do projeto HealthyGo" loading="lazy" width="800" height="500"></div>
+            <div class="case-body">
+              <h3>HealthyGo</h3>
+              <p>Encontra a unidade de saúde mais próxima em Três Lagoas, com tempo de espera, telefone e localização no mapa.</p>
+              <div class="tag-row"><span class="tag">Node.js</span><span class="tag">JavaScript</span><span class="tag">Mapas</span></div>
+              <div class="case-links"><a class="link-arrow" href="https://pedrocampanari.github.io/healthygo/" target="_blank" rel="noopener">Ver online <svg class="i"><use href="../assets/icons.svg#external"/></svg></a><a class="link-arrow" href="https://github.com/pedrocampanari/healthygo" target="_blank" rel="noopener">Código <svg class="i"><use href="../assets/icons.svg#github"/></svg></a></div>
+            </div>
+          </article>
+          <article class="card case-card project-item" data-category="web ia">
+            <div class="case-media case-media--art art-green"><span class="case-badge">Automação</span><span class="art-icon"><svg class="i"><use href="../assets/icons.svg#layers"/></svg></span></div>
+            <div class="case-body">
+              <h3>TableGenerator</h3>
+              <p>Envie uma planilha Excel e receba as tabelas geradas e formatadas automaticamente, sem trabalho manual.</p>
+              <div class="tag-row"><span class="tag">Node.js</span><span class="tag">Python</span><span class="tag">Excel</span></div>
+              <div class="case-links"><a class="link-arrow" href="https://tablegenerator.onrender.com" target="_blank" rel="noopener">Ver online <svg class="i"><use href="../assets/icons.svg#external"/></svg></a></div>
+            </div>
+          </article>
+          <article class="card case-card project-item" data-category="web">
+            <div class="case-media case-media--art art-cyan"><span class="case-badge">Gestão de equipe</span><span class="art-icon"><svg class="i"><use href="../assets/icons.svg#users"/></svg></span></div>
+            <div class="case-body">
+              <h3>EaglesTools</h3>
+              <p>Gestão de tarefas e arquivos da equipe de robótica, com atualização em tempo real via WebSocket.</p>
+              <div class="tag-row"><span class="tag">Node.js</span><span class="tag">MongoDB</span><span class="tag">WebSocket</span></div>
+              <div class="case-links"><a class="link-arrow" href="https://pedrocampanari.github.io/eaglestools/" target="_blank" rel="noopener">Ver online <svg class="i"><use href="../assets/icons.svg#external"/></svg></a><a class="link-arrow" href="https://github.com/pedrocampanari/eaglestools" target="_blank" rel="noopener">Código <svg class="i"><use href="../assets/icons.svg#github"/></svg></a></div>
+            </div>
+          </article>
+          <article class="card case-card project-item" data-category="web">
+            <div class="case-media case-media--art art-violet"><span class="case-badge">Educação</span><span class="art-icon"><svg class="i"><use href="../assets/icons.svg#code"/></svg></span></div>
+            <div class="case-body">
+              <h3>Corretor de algoritmos</h3>
+              <p>Painel para alunos acompanharem e enviarem exercícios de algoritmos para correção.</p>
+              <div class="tag-row"><span class="tag">JavaScript</span><span class="tag">HTML</span><span class="tag">CSS</span></div>
+              <div class="case-links"><a class="link-arrow" href="https://pedrocampanari.github.io/corretor-de-agloritmos/" target="_blank" rel="noopener">Ver online <svg class="i"><use href="../assets/icons.svg#external"/></svg></a><a class="link-arrow" href="https://github.com/pedrocampanari/corretor-de-agloritmos" target="_blank" rel="noopener">Código <svg class="i"><use href="../assets/icons.svg#github"/></svg></a></div>
+            </div>
+          </article>
+          <article class="card case-card project-item" data-category="web">
+            <div class="case-media case-media--art art-gold"><span class="case-badge">Educação</span><span class="art-icon"><svg class="i"><use href="../assets/icons.svg#book"/></svg></span></div>
+            <div class="case-body">
+              <h3>Aula interativa de Cálculo III</h3>
+              <p>Material de revisão interativo sobre coordenadas cilíndricas e integrais triplas, com analogias e exercícios.</p>
+              <div class="tag-row"><span class="tag">JavaScript</span><span class="tag">KaTeX</span></div>
+              <div class="case-links"><a class="link-arrow" href="https://pedrocampanari.github.io/aula-calculo-iii/" target="_blank" rel="noopener">Ver online <svg class="i"><use href="../assets/icons.svg#external"/></svg></a><a class="link-arrow" href="https://github.com/pedrocampanari/aula-calculo-iii" target="_blank" rel="noopener">Código <svg class="i"><use href="../assets/icons.svg#github"/></svg></a></div>
+            </div>
+          </article>
+          <article class="card case-card project-item" data-category="ia">
+            <div class="case-media case-media--art art-blue"><span class="case-badge">IA + WhatsApp</span><span class="art-icon"><svg class="i"><use href="../assets/icons.svg#message"/></svg></span></div>
+            <div class="case-body">
+              <h3>Assistente de IA no WhatsApp</h3>
+              <p>Mensagens, áudios e fotos do WhatsApp roteados para agentes de IA, com resumo diário e histórico no Supabase.</p>
+              <div class="tag-row"><span class="tag">FastAPI</span><span class="tag">Twilio</span><span class="tag">Supabase</span></div>
+              <div class="case-links"><span class="tag">Projeto privado · demo sob consulta</span></div>
+            </div>
+          </article>
+          <article class="card case-card project-item" data-category="ia web">
+            <div class="case-media case-media--art art-green"><span class="case-badge">App desktop + IA</span><span class="art-icon"><svg class="i"><use href="../assets/icons.svg#book"/></svg></span></div>
+            <div class="case-body">
+              <h3>Tesseract</h3>
+              <p>Conecta Google Drive, Classroom e Moodle, exporta trabalhos em PDF/DOCX no padrão ABNT e se integra ao Claude via MCP.</p>
+              <div class="tag-row"><span class="tag">Electron</span><span class="tag">FastAPI</span><span class="tag">PostgreSQL</span><span class="tag">Docker</span></div>
+              <div class="case-links"><span class="tag">Projeto privado · demo sob consulta</span></div>
+            </div>
+          </article>
+          <article class="card case-card project-item" data-category="ia">
+            <div class="case-media case-media--art art-gold"><span class="case-badge">Automação</span><span class="art-icon"><svg class="i"><use href="../assets/icons.svg#activity"/></svg></span></div>
+            <div class="case-body">
+              <h3>Coach de corrida com IA</h3>
+              <p>Métricas reais do Garmin viram um treino personalizado diário, entregue por e-mail, planilha e agenda.</p>
+              <div class="tag-row"><span class="tag">Python</span><span class="tag">SQLite</span><span class="tag">Google APIs</span></div>
+              <div class="case-links"><span class="tag">Projeto privado · demo sob consulta</span></div>
+            </div>
+          </article>
+          <article class="card case-card project-item" data-category="ia">
+            <div class="case-media case-media--art art-violet"><span class="case-badge">Infra · Evento</span><span class="art-icon"><svg class="i"><use href="../assets/icons.svg#server"/></svg></span></div>
+            <div class="case-body">
+              <h3>Auditoria automática de laboratório</h3>
+              <p>Verifica via SSH, máquina por máquina, se os softwares de um evento acadêmico estão instalados e funcionando.</p>
+              <div class="tag-row"><span class="tag">Python</span><span class="tag">SSH</span><span class="tag">Linux</span></div>
+              <div class="case-links"><span class="tag">Projeto privado · demo sob consulta</span></div>
+            </div>
+          </article>
+          <article class="card case-card project-item" data-category="iot">
+            <div class="case-media case-media--art art-cyan"><span class="case-badge">IoT · Saúde pública</span><span class="art-icon"><svg class="i"><use href="../assets/icons.svg#monitor"/></svg></span></div>
+            <div class="case-body">
+              <h3>TV Box e-SUS otimizado</h3>
+              <p>Player de quiosque em C++ que transforma uma TV Box de 2 GB em painel de campanhas de uma Secretaria de Saúde.</p>
+              <div class="tag-row"><span class="tag">C++</span><span class="tag">Raylib</span><span class="tag">mpv</span><span class="tag">Armbian</span></div>
+              <div class="case-links"><a class="link-arrow" href="https://github.com/pedrocampanari/tvbox-esus-otimizado" target="_blank" rel="noopener">Código <svg class="i"><use href="../assets/icons.svg#github"/></svg></a></div>
+            </div>
+          </article>
+          <article class="card case-card project-item" data-category="iot">
+            <div class="case-media case-media--art art-blue"><span class="case-badge">Controle de acesso</span><span class="art-icon"><svg class="i"><use href="../assets/icons.svg#lock"/></svg></span></div>
+            <div class="case-body">
+              <h3>Fechadura eletrônica</h3>
+              <p>Trava de porta automatizada com microcontrolador para controle de acesso a salas.</p>
+              <div class="tag-row"><span class="tag">Arduino</span><span class="tag">C++</span></div>
+              <div class="case-links"><span class="tag">Projeto privado · demo sob consulta</span></div>
+            </div>
+          </article>
+          <article class="card case-card project-item" data-category="iot">
+            <div class="case-media case-media--art art-green"><span class="case-badge">Educação · Robótica</span><span class="art-icon"><svg class="i"><use href="../assets/icons.svg#chip"/></svg></span></div>
+            <div class="case-body">
+              <h3>Biblioteca CriatronixLAB</h3>
+              <p>Biblioteca Arduino com exemplos para facilitar o uso de kits de robótica educacional.</p>
+              <div class="tag-row"><span class="tag">C++</span><span class="tag">Arduino</span></div>
+              <div class="case-links"><a class="link-arrow" href="https://github.com/pedrocampanari/criatronixLAB_lib" target="_blank" rel="noopener">Código <svg class="i"><use href="../assets/icons.svg#github"/></svg></a></div>
+            </div>
+          </article>
+          <article class="card case-card project-item" data-category="eng">
+            <div class="case-media case-media--art art-violet"><span class="case-badge">Estruturas de dados</span><span class="art-icon"><svg class="i"><use href="../assets/icons.svg#database"/></svg></span></div>
+            <div class="case-body">
+              <h3>Estacionamento inteligente</h3>
+              <p>Gerencia vagas em uma via usando tabela hash e árvores rubro-negras, com fila de espera e fusão de vagas.</p>
+              <div class="tag-row"><span class="tag">C</span><span class="tag">Hash</span><span class="tag">Rubro-negra</span></div>
+              <div class="case-links"><a class="link-arrow" href="https://github.com/pedrocampanari/on-street-parking" target="_blank" rel="noopener">Código <svg class="i"><use href="../assets/icons.svg#github"/></svg></a></div>
+            </div>
+          </article>
+          <article class="card case-card project-item" data-category="eng">
+            <div class="case-media case-media--art art-cyan"><span class="case-badge">Arquitetura</span><span class="art-icon"><svg class="i"><use href="../assets/icons.svg#chip"/></svg></span></div>
+            <div class="case-body">
+              <h3>Simulador de processador</h3>
+              <p>Monta e executa um assembly didático com ULA, registradores e ciclo de busca, decodificação e execução.</p>
+              <div class="tag-row"><span class="tag">C</span><span class="tag">Makefile</span></div>
+              <div class="case-links"><span class="tag">Projeto privado · demo sob consulta</span></div>
+            </div>
+          </article>
+          <article class="card case-card project-item" data-category="eng">
+            <div class="case-media case-media--art art-blue"><span class="case-badge">Banco de dados</span><span class="art-icon"><svg class="i"><use href="../assets/icons.svg#database"/></svg></span></div>
+            <div class="case-body">
+              <h3>Banco de dados de e-commerce</h3>
+              <p>Modelagem completa de uma loja virtual em PostgreSQL: DER, carga de dados em massa e consultas analíticas.</p>
+              <div class="tag-row"><span class="tag">PostgreSQL</span><span class="tag">Python</span></div>
+              <div class="case-links"><span class="tag">Projeto privado · demo sob consulta</span></div>
+            </div>
+          </article>
+          <article class="card case-card project-item" data-category="sites">
+            <div class="case-media"><span class="case-badge">Landing page</span><img src="../assets/thumbnail/brasilidades.webp" alt="Tela do projeto Brasilidades Chocolateria" loading="lazy" width="800" height="500"></div>
+            <div class="case-body">
+              <h3>Brasilidades Chocolateria</h3>
+              <p>Site institucional para uma chocolateria artesanal, com cardápio e apresentação da marca.</p>
+              <div class="tag-row"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+              <div class="case-links"><a class="link-arrow" href="https://pedrocampanari.github.io/brasilidadeschocolateria/" target="_blank" rel="noopener">Ver online <svg class="i"><use href="../assets/icons.svg#external"/></svg></a><a class="link-arrow" href="https://github.com/pedrocampanari/brasilidadeschocolateria" target="_blank" rel="noopener">Código <svg class="i"><use href="../assets/icons.svg#github"/></svg></a></div>
+            </div>
+          </article>
+          <article class="card case-card project-item" data-category="sites">
+            <div class="case-media"><span class="case-badge">Landing page</span><img src="../assets/thumbnail/ecoh2o.webp" alt="Tela do projeto EcoH2O" loading="lazy" width="800" height="500"></div>
+            <div class="case-body">
+              <h3>EcoH2O</h3>
+              <p>Landing page de energia sustentável com chamadas para contato e seção de dúvidas.</p>
+              <div class="tag-row"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Bootstrap</span></div>
+              <div class="case-links"><a class="link-arrow" href="https://pedrocampanari.github.io/ecoh2o/" target="_blank" rel="noopener">Ver online <svg class="i"><use href="../assets/icons.svg#external"/></svg></a><a class="link-arrow" href="https://github.com/pedrocampanari/ecoh2o" target="_blank" rel="noopener">Código <svg class="i"><use href="../assets/icons.svg#github"/></svg></a></div>
+            </div>
+          </article>
+          <article class="card case-card project-item" data-category="sites">
+            <div class="case-media"><span class="case-badge">Campanha</span><img src="../assets/thumbnail/gatinhos.webp" alt="Tela do projeto #DeOlhoNoENEM" loading="lazy" width="800" height="500"></div>
+            <div class="case-body">
+              <h3>#DeOlhoNoENEM</h3>
+              <p>Página de campanha para estudantes do ENEM, com design leve e divertido.</p>
+              <div class="tag-row"><span class="tag">HTML</span><span class="tag">CSS</span></div>
+              <div class="case-links"><a class="link-arrow" href="https://pedrocampanari.github.io/deolhonoenem/" target="_blank" rel="noopener">Ver online <svg class="i"><use href="../assets/icons.svg#external"/></svg></a><a class="link-arrow" href="https://github.com/pedrocampanari/deolhonoenem" target="_blank" rel="noopener">Código <svg class="i"><use href="../assets/icons.svg#github"/></svg></a></div>
+            </div>
+          </article>
+          <article class="card case-card project-item" data-category="sites">
+            <div class="case-media"><span class="case-badge">Ferramenta web</span><img src="../assets/thumbnail/pixelart.webp" alt="Tela do projeto Pixel Art" loading="lazy" width="800" height="500"></div>
+            <div class="case-body">
+              <h3>Pixel Art</h3>
+              <p>Editor de pixel art que roda direto no navegador.</p>
+              <div class="tag-row"><span class="tag">JavaScript</span><span class="tag">Canvas</span></div>
+              <div class="case-links"><a class="link-arrow" href="https://pedrocampanari.github.io/pixelart/" target="_blank" rel="noopener">Ver online <svg class="i"><use href="../assets/icons.svg#external"/></svg></a><a class="link-arrow" href="https://github.com/pedrocampanari/pixelart" target="_blank" rel="noopener">Código <svg class="i"><use href="../assets/icons.svg#github"/></svg></a></div>
+            </div>
+          </article>
+          <article class="card case-card project-item" data-category="sites">
+            <div class="case-media"><span class="case-badge">Jogo</span><img src="../assets/thumbnail/snakegame.webp" alt="Tela do projeto Jogo da cobrinha" loading="lazy" width="800" height="500"></div>
+            <div class="case-body">
+              <h3>Jogo da cobrinha</h3>
+              <p>O clássico Snake reconstruído do zero em JavaScript puro.</p>
+              <div class="tag-row"><span class="tag">JavaScript</span><span class="tag">Canvas</span></div>
+              <div class="case-links"><a class="link-arrow" href="https://pedrocampanari.github.io/snakeGame/" target="_blank" rel="noopener">Ver online <svg class="i"><use href="../assets/icons.svg#external"/></svg></a><a class="link-arrow" href="https://github.com/pedrocampanari/snakeGame" target="_blank" rel="noopener">Código <svg class="i"><use href="../assets/icons.svg#github"/></svg></a></div>
+            </div>
+          </article>
+
         </div>
-    </header>
-    <main>
-        <section class="container pb-5">
-            <div class="row">
-                <div class="col pt-3 pb-3">
-                    <h1 class="title-style">Desenvolvimento Web - HTML, CSS & JS</h1>
-                    <hr>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col d-flex box-projects">
-                    <a href="https://pedrocampanari.github.io/deolhonoenem/" target="_blank" rel="noopener noreferrer">
-                        <div class="card" style="width: 24rem;">
-                            <img src="../assets/thumbnail/gatinhos.jpg" class="card-img-top" alt="...">
-                            <div class="card-body">
-                                <h5 class="card-title">Gatinhos - #DeOlhoNoENEM</h5>
-                                <p class="card-text">Some quick example text to build on the card title and make up the
-                                    bulk
-                                    of the card's content.</p>
-                            </div>
-                        </div>
-                    </a>
-                    <a href="https://pedrocampanari.github.io/snakeGame/" target="_blank" rel="noopener noreferrer">
-                        <div class="card" style="width: 24rem;">
-                            <img src="../assets/thumbnail/snakegame.jpg" class="card-img-top" alt="...">
-                            <div class="card-body">
-                                <h5 class="card-title">Jogo da cobrinha</h5>
-                                <p class="card-text">Some quick example text to build on the card title and make up the
-                                    bulk
-                                    of the card's content.</p>
-                            </div>
-                        </div>
-                    </a>
-                    <a href="https://pedrocampanari.github.io/brasilidadeschocolateria/" target="_blank"
-                        rel="noopener noreferrer">
-                        <div class="card" style="width: 24rem;">
-                            <img src="../assets/thumbnail/brasilidades.jpg" class="card-img-top" alt="...">
-                            <div class="card-body">
-                                <h5 class="card-title">Brasiidades Chocolateria</h5>
-                                <p class="card-text">Some quick example text to build on the card title and make up the
-                                    bulk
-                                    of the card's content.</p>
-                            </div>
-                        </div>
-                    </a>
-                    <a href="https://pedrocampanari.github.io/pixelart/" target="_blank" rel="noopener noreferrer">
-                        <div class="card" style="width: 24rem;">
-                            <img src="../assets/thumbnail/pixelart.jpg" class="card-img-top" alt="...">
-                            <div class="card-body">
-                                <h5 class="card-title">Pixelart</h5>
-                                <p class="card-text">Some quick example text to build on the card title and make up the
-                                    bulk
-                                    of the card's content.</p>
-                            </div>
-                        </div>
-                    </a>
-                    <a href="https://pedrocampanari.github.io/ecoh2o/" target="_blank" rel="noopener noreferrer">
-                        <div class="card" style="width: 24rem;">
-                            <img src="../assets/thumbnail/ecoh2o.jpg" class="card-img-top" alt="...">
-                            <div class="card-body">
-                                <h5 class="card-title">EcoH2O</h5>
-                                <p class="card-text">Some quick example text to build on the card title and make up the
-                                    bulk
-                                    of the card's content.</p>
-                            </div>
-                        </div>
-                    </a>
+      </div>
+    </section>
 
-                    <a href="https://pedrocampanari.github.io/healthygo/" target="_blank" rel="noopener noreferrer">
-                        <div class="card" style="width: 24rem;">
-                            <img src="../assets/thumbnail/healthygo.jpg" class="card-img-top" alt="...">
-                            <div class="card-body">
-                                <h5 class="card-title">Healthy GO</h5>
-                                <p class="card-text">Some quick example text to build on the card title and make up the
-                                    bulk
-                                    of the card's content.</p>
-                            </div>
-                        </div>
-                    </a>
-
-
-                </div>
-            </div>
-
-        </section>
-
-        <section class="container-fluid bg-section-2 pb-5">
-            <section class="container">
-                <div class="row">
-                    <div class="col pt-5 pb-3">
-                        <h1 class="title-style">Design Gráfico - Ps, Ai, An & Xd</h1>
-                        <hr>
-                    </div>
-                </div>
-                <div class="row">
-                    <div id="carouselExampleCaptions" class="carousel slide ">
-                        <div class="carousel-indicators">
-                            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0"
-                                class="active" aria-current="true" aria-label="Slide 1"></button>
-                            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
-                                aria-label="Slide 2"></button>
-                            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
-                                aria-label="Slide 3"></button>
-                        </div>
-                        <div class="carousel-inner">
-                            
-                            <div class="carousel-item active">
-                                <img src="../assets/thumbnail/Banner1.png" class="d-block w-100" alt="...">
-                                <div class="carousel-caption d-none d-md-block">
-                                    <h5>Banner comercial</h5>
-                                    <p>Produção feita com Adobe Photoshop</p>
-                                </div>
-                            </div>
-                            <div class="carousel-item">
-                                <img src="../assets/thumbnail/Banner2.png" class="d-block w-100" alt="...">
-                                <div class="carousel-caption d-none d-md-block">
-                                    <h5 style="color: black;">Banner comercial</h5>
-                                    <p style="color: black;">Produção feita com Adobe Photoshop</p>
-                                </div>
-                            </div>
-                            <div class="carousel-item  ">
-                                <div class="d-flex justify-content-center">
-                                    <img src="../assets/thumbnail/animation.gif" class="d-block w-90 h-100" alt="...">
-
-                                </div>
-                                <div class="carousel-caption d-none d-md-block">
-                                    <h5>Cenário e texturas</h5>
-                                    <p>Produção feita no Adobe Animate</p>
-                                </div>
-                            </div>
-                        </div>
-                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
-                            data-bs-slide="prev">
-                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                            <span class="visually-hidden">Previous</span>
-                        </button>
-                        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
-                            data-bs-slide="next">
-                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                            <span class="visually-hidden">Next</span>
-                        </button>
-                    </div>
-
-                </div>
-            </section>
-        </section>
-    </main>
-
-    <footer class="">
-        <div class="container">
-            <div class="row">
-                <div class="col">
-                    <a href="../index.html" class="nav-link-lg-2">pedrocampanari <span class="span-offset">|</span>
-                        developer</a>
-                </div>
-                <div class="col">
-                    <div class="footer-menu">
-                        <a href="../html/about.html">Sobre</a>
-                        <a href="../html/projects.html">Projetos</a>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="footer-menu">
-                        <a href="../html/services.html">Serviços</a>
-                        <a href="../html/contact.html">Contate-nos</a>
-
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="footer-menu-social">
-                        <a href="https://instagram.com/pedrocampanari01" target="_blank"><img width="40rem"
-                                src="../assets/icons/instagram.png"></a>
-                        <a href="https://facebook.com/" target="_blank"><img width="40rem"
-                                src="../assets/icons/facebook.png"></a>
-                        <a href="https://linkedin.com/" target="_blank"><img width="40rem"
-                                src="../assets/icons/linkedin.png"></a>
-                    </div>
-                </div>
-            </div>
-            <div class="row">
-                <p class="pt-5" style="text-align: center; color: aliceblue; font-weight: 500;">TODOS OS DIREITOS
-                    RESERVADOS! &copy; pedrocampanari</p>
-            </div>
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">Design gráfico</span>
+          <h2 class="h2">Também cuido do <span class="gradient-text">visual</span></h2>
+          <p class="lead">Banners, peças comerciais e animações feitas no Photoshop e no Animate.</p>
         </div>
-    </footer>
+        <div class="gallery" data-stagger="0.1">
+          <figure><img src="../assets/thumbnail/animation.gif" alt="Cenário animado com texturas criado no Adobe Animate" loading="lazy"><figcaption><strong>Cenário e texturas</strong>Adobe Animate</figcaption></figure>
+          <figure><img src="../assets/thumbnail/Banner1.webp" alt="Banner comercial produzido no Photoshop" loading="lazy"><figcaption><strong>Banner comercial</strong>Adobe Photoshop</figcaption></figure>
+          <figure><img src="../assets/thumbnail/Banner2.webp" alt="Segundo banner comercial produzido no Photoshop" loading="lazy"><figcaption><strong>Banner comercial</strong>Adobe Photoshop</figcaption></figure>
+        </div>
+      </div>
+    </section>
 
+    <section class="section">
+      <div class="container">
+        <div class="cta-band" data-reveal="zoom">
+          <span class="eyebrow">Seu projeto aqui</span>
+          <h2 class="h2">Gostou do que viu? <span class="gradient-text">O próximo case pode ser o seu.</span></h2>
+          <p class="lead">Conte sua ideia e receba um diagnóstico gratuito com o caminho mais rápido para colocá-la no ar.</p>
+          <div class="hero-ctas">
+            <a href="contact.html" class="btn btn-primary">Solicitar orçamento <svg class="i"><use href="../assets/icons.svg#arrow"/></svg></a>
+            <a href="https://github.com/pedrocampanari" target="_blank" rel="noopener" class="btn btn-ghost"><svg class="i"><use href="../assets/icons.svg#github"/></svg>Ver GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
 
-    <script src="../js/script.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
-        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
-        crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js"
-        integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy"
-        crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
-        crossorigin="anonymous"></script>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a href="../index.html" class="brand"><img src="../assets/logo-sm.png" alt="" width="40" height="40"><span>Pedro Campanari<small>Software &amp; Automação</small></span></a>
+          <p>Sistemas web, automação com IA e IoT sob medida para empresas e instituições que querem crescer com tecnologia.</p>
+          <div class="socials">
+            <a href="https://github.com/pedrocampanari" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i"><use href="../assets/icons.svg#github"/></svg></a>
+            <a href="https://instagram.com/phcampanari" target="_blank" rel="noopener" aria-label="Instagram"><svg class="i"><use href="../assets/icons.svg#instagram"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="../index.html">Início</a></li>
+            <li><a href="projects.html">Projetos</a></li>
+            <li><a href="about.html">Sobre</a></li>
+            <li><a href="contact.html">Contato</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Soluções</h4>
+          <ul>
+            <li><a href="services.html#web">Sistemas web</a></li>
+            <li><a href="services.html#ia">Agentes de IA</a></li>
+            <li><a href="services.html#iot">IoT e embarcados</a></li>
+            <li><a href="services.html#sites">Sites e landing pages</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contato</h4>
+          <ul>
+            <li><a href="contact.html">Solicitar orçamento</a></li>
+            <li data-contact-optional><a href="#" data-whatsapp>WhatsApp</a></li>
+            <li data-contact-optional><a href="#" data-email><span data-email-text>E-mail</span></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Pedro Campanari. Todos os direitos reservados.</span>
+        <span>Feito à mão com HTML, CSS e JavaScript.</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" aria-label="Voltar ao topo"><svg class="i"><use href="../assets/icons.svg#arrow-up"/></svg></button>
+  <script src="../js/main.js"></script>
 </body>
 
 </html>

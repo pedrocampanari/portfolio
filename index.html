@@ -2,157 +2,400 @@
 <html lang="pt-BR">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="css/style.css">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
-    <title>Pedro Campanari - Portifólio</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pedro Campanari | Sistemas web, automação com IA e IoT sob medida</title>
+  <meta name="description" content="Desenvolvo sistemas web, automações com inteligência artificial e soluções embarcadas sob medida para empresas e instituições. Engenharia de Computação (IFMS) e campeão mundial de robótica.">
+  <meta name="theme-color" content="#07060f">
+  <meta property="og:title" content="Pedro Campanari | Software sob medida que resolve">
+  <meta property="og:description" content="Sistemas web, agentes de IA, automações e IoT para tirar processos do papel e da planilha.">
+  <meta property="og:image" content="https://pedrocampanari.github.io/portfolio/assets/banners/banner.webp">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/logo-sm.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="preload" as="image" href="assets/banners/banner.webp">
 </head>
 
 <body>
-    <header>
-        <div class="nav-stickly">
-            <nav class="container-xl pt-3 pb-3">
-                <div class="d-flex nav-box">
-                    <div class="nav-box-item">
-                        <a href="index.html" class="nav-link-lg">pedrocampanari</a>
-                        <span class="span-offset">|</span>
-                        <a href="index.html" class="nav-link-a-lg">developer</a>
-                    </div>
-                    <div class="nav-box-item">
-                        <a href="index.html" class="nav-link"><span class="icon"><img
-                                    src="assets/icons/home.png"></span>Home</a>
-                        <a href="html/about.html" class="nav-link"><span class="icon"><img
-                                    src="assets/icons/info.png"></span>Sobre</a>
-                        <a href="html/projects.html" class="nav-link"><span class="icon"><img
-                                    src="assets/icons/projects.png"></span>Projetos</a>
-                        <a href="html/tech.html" class="nav-link"><span class="icon"><img
-                                    src="assets/icons/connection.png"></span>Tecnologias</a>
-                        <a href="html/contact.html" class="btn-contact-us">Contate-nos</a>
-                    </div>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <div class="progress" aria-hidden="true"></div>
 
-                </div>
-            </nav>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="brand" aria-label="Pedro Campanari, início">
+        <img src="assets/logo-sm.png" alt="" width="40" height="40">
+        <span>Pedro Campanari<small>Software &amp; Automação</small></span>
+      </a>
+      <nav class="nav-links" aria-label="Principal">
+        <a href="index.html" aria-current="page">Início</a>
+        <a href="html/services.html">Soluções</a>
+        <a href="html/projects.html">Projetos</a>
+        <a href="html/about.html">Sobre</a>
+        <a href="html/contact.html">Contato</a>
+      </nav>
+      <a href="html/contact.html" class="btn btn-primary btn-sm nav-cta">Solicitar orçamento <svg class="i"><use href="assets/icons.svg#arrow"/></svg></a>
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu"><span></span></button>
+    </div>
+  </header>
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Menu móvel">
+    <a href="index.html" aria-current="page">Início</a>
+    <a href="html/services.html">Soluções</a>
+    <a href="html/projects.html">Projetos</a>
+    <a href="html/about.html">Sobre</a>
+    <a href="html/contact.html">Contato</a>
+    <a href="html/contact.html" class="btn btn-primary btn-block">Solicitar orçamento</a>
+  </nav>
+
+  <main id="conteudo">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="bg-fx" aria-hidden="true">
+        <div class="bg-grid"></div>
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+      </div>
+      <div class="container hero-grid">
+        <div class="hero-enter">
+          <span class="status-pill"><span class="dot"></span><strong>Agenda aberta</strong> para novos projetos</span>
+          <h1 class="display">Software sob medida que <span class="gradient-text">tira seu processo do papel</span></h1>
+          <p class="rotator-line">Especialista em <span class="typed" data-typed="sistemas web|agentes de IA|automação de processos|IoT e sistemas embarcados|integrações com Google e WhatsApp">sistemas web</span></p>
+          <p class="lead">Ajudo empresas, clínicas e instituições a trocar planilhas, tarefas repetitivas e sistemas engessados por soluções digitais rápidas, seguras e fáceis de usar, do protótipo ao servidor em produção.</p>
+          <div class="hero-ctas">
+            <a href="html/contact.html" class="btn btn-primary">Quero tirar meu projeto do papel <svg class="i"><use href="assets/icons.svg#arrow"/></svg></a>
+            <a href="#cases" class="btn btn-ghost">Ver resultados</a>
+          </div>
+          <ul class="proof">
+            <li><svg class="i"><use href="assets/icons.svg#trophy"/></svg>Campeão mundial de robótica</li>
+            <li><svg class="i"><use href="assets/icons.svg#graduation"/></svg>Engenharia de Computação · IFMS</li>
+            <li><svg class="i"><use href="assets/icons.svg#pin"/></svg>Três Lagoas, MS · atendo todo o Brasil</li>
+          </ul>
         </div>
-        <div class="banner-top">
-            <div class="container-xl">
-                <div class="d-flex banner-top-box pt-5 typewriter">
-                    <span class="span-banner-top ">SOLUÇÕES</span>
-                    <span class="span-banner-top" id="text2">TECNOLÓGICAS...</span>
-                </div>
-                <div class="description">
-                    <p class="banner-top-description">Oferecemos soluções tecnológicas inovadoras que transformam ideias
-                        em realidade. Com expertise em desenvolvimento de software, IoT e automação, ajudamos empresas a
-                        alcançar resultados excepcionais e a se <span
-                            style="background-color: #4949fd; font-weight:bold; padding:0 6px 0 6px;">DESTACAR EM UM
-                            MERCADO COMPETITIVO!</span></p>
-                </div>
-            </div>
+
+        <div class="hero-visual">
+          <div class="hero-ring" aria-hidden="true"></div>
+          <div class="hero-photo">
+            <img src="assets/banners/banner.webp" alt="Ilustração de Pedro Campanari cercado por ícones de tecnologia" width="900" height="900" fetchpriority="high">
+          </div>
+          <div class="float-chip chip-1" aria-hidden="true"><span class="ico"><svg class="i"><use href="assets/icons.svg#bot"/></svg></span><span>Agente de IA<small>respondendo 24/7</small></span></div>
+          <div class="float-chip chip-2" aria-hidden="true"><span class="ico"><svg class="i"><use href="assets/icons.svg#zap"/></svg></span><span>Deploy feito<small>HTTPS + Docker</small></span></div>
+          <div class="float-chip chip-3" aria-hidden="true"><span class="ico"><svg class="i"><use href="assets/icons.svg#shield"/></svg></span><span>Login seguro<small>JWT + 2FA</small></span></div>
         </div>
-    </header>
-    <main>
-        <section class="container">
-            <div class="row">
-                <div class="col pt-4 pb-3">
-                    <h1 class="title-style">Skills & Experiences</h1>
-                    <hr>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col box-section d-flex" id="box-section">
-                    <a href="#box-section" class="section1-container-item"><img src="assets/homeImages/tools.jpg"
-                            width="100%" height="100%"></a>
-                    <a href="#box-section" class="section1-container-item"><img src="assets/homeImages/tools2.jpg"
-                            width="100%" height="100%"></a>
-                    <a href="#box-section" class="section1-container-item"><img src="assets/homeImages/tools3.jpg"
-                            width="100%" height="100%"></a>
-                    <a href="#box-section" class="section1-container-item"><img src="assets/homeImages/obr.jpg"
-                            width="100%" height="100%"></a>
-                    <a href="#box-section" class="section1-container-item"><img src="assets/homeImages/fll.jpg"
-                            width="100%" height="100%"></a>
-                    <a href="#box-section" class="section1-container-item"><img src="assets/homeImages/fll2.jpg"
-                            width="100%" height="100%"></a>
-                </div>
-            </div>
-        </section>
+      </div>
+      <a href="#solucoes" class="scroll-cue" aria-label="Rolar para soluções"><span class="mouse"></span>Rolar</a>
+    </section>
 
-        <div class="background-2-section mt-5 p-5">
-            <section class="container-fluid">
-                <div class="row">
+    <!-- STACK MARQUEE -->
+    <div class="marquee" aria-label="Tecnologias que uso">
+      <div class="marquee-track">
+        <span>Python</span><span>FastAPI</span><span>React</span><span>Laravel</span><span>Node.js</span><span>TypeScript</span><span>PostgreSQL</span><span>MySQL</span><span>Docker</span><span>AWS</span><span>Electron</span><span>C / C++</span><span>ESP32</span><span>Linux</span><span>Claude &amp; LLMs</span>
+        <span aria-hidden="true">Python</span><span aria-hidden="true">FastAPI</span><span aria-hidden="true">React</span><span aria-hidden="true">Laravel</span><span aria-hidden="true">Node.js</span><span aria-hidden="true">TypeScript</span><span aria-hidden="true">PostgreSQL</span><span aria-hidden="true">MySQL</span><span aria-hidden="true">Docker</span><span aria-hidden="true">AWS</span><span aria-hidden="true">Electron</span><span aria-hidden="true">C / C++</span><span aria-hidden="true">ESP32</span><span aria-hidden="true">Linux</span><span aria-hidden="true">Claude &amp; LLMs</span>
+      </div>
+    </div>
 
-                    <div class="col-5 d-flex sect-row-col-2-galery">
-                        <img src="assets/homeImages/foto2.jpg" width="500px" height="560px">
-                    </div>
-                    <div class="col-7 p-5">
-                        <h1 class="title-style-2">World champion in <span
-                                style="color: rgb(255, 230, 5);">Australia</span>🥇</h1>
-                        <p class="banner-top-description-2">Em 2023, tive a honra de ser campeão mundial de robótica no
-                            torneio Asia Pacific FLL Open Championship, realizado na Austrália, com a equipe Eagles,
-                            representando o SESI de Osvaldo Cruz. Foi uma conquista extraordinária, resultado de muito
-                            trabalho em equipe, inovação e paixão pela robótica. Nossa equipe enfrentou desafios
-                            incríveis, mas graças à nossa <span
-                                style="background-color: #07d200; font-weight:bold; padding:0 6px 0 6px;">DEDICAÇÃO E CRIATIVIDADE,</span> conseguimos
-                            <span style="background-color: #07d200; font-weight:bold; padding:0 6px 0 6px;"> ALCANÇAR O
-                                TOPO!</span>
-                        </p>
-                    </div>
-
-                </div>
-            </section>
+    <!-- PROBLEMS / SERVICES -->
+    <section class="section" id="solucoes">
+      <div class="container">
+        <div class="section-head center" data-reveal>
+          <span class="eyebrow">Como posso ajudar</span>
+          <h2 class="h2">Soluções para quem quer <span class="gradient-text">ganhar tempo e escalar</span></h2>
+          <p class="lead">Você explica o problema do dia a dia; eu desenho, construo e coloco no ar a solução, com código seu e documentação.</p>
         </div>
-    </main>
 
+        <div class="grid grid-4" data-stagger="0.1">
+          <article class="card service-card">
+            <div class="icon-box"><svg class="i"><use href="assets/icons.svg#code"/></svg></div>
+            <h3 class="h3">Sistemas web sob medida</h3>
+            <p>Painéis administrativos, portais e plataformas que substituem planilhas e processos manuais.</p>
+            <ul class="check-list">
+              <li>Login seguro com 2FA</li>
+              <li>Geração de PDFs, QR Code e e-mails</li>
+              <li>Painel para sua equipe editar tudo</li>
+            </ul>
+            <a href="html/services.html#web" class="link-arrow">Saiba mais <svg class="i"><use href="assets/icons.svg#arrow"/></svg></a>
+          </article>
 
-    <footer class="">
-        <div class="container">
-            <div class="row">
-                <div class="col">
-                    <a href="index.html" class="nav-link-lg-2">pedrocampanari <span class="span-offset">|</span>
-                        developer</a>
-                </div>
-                <div class="col">
-                    <div class="footer-menu">
-                        <a href="html/about.html">Sobre</a>
-                        <a href="html/projects.html">Projetos</a>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="footer-menu">
-                        <a href="html/services.html">Serviços</a>
-                        <a href="html/contact.html">Contate-nos</a>
+          <article class="card service-card">
+            <div class="icon-box"><svg class="i"><use href="assets/icons.svg#bot"/></svg></div>
+            <h3 class="h3">Agentes de IA e automação</h3>
+            <p>Assistentes que atendem no WhatsApp, leem documentos e executam tarefas por você.</p>
+            <ul class="check-list">
+              <li>Atendimento e resumos automáticos</li>
+              <li>Integração com Gmail, Agenda e Planilhas</li>
+              <li>Relatórios diários sem esforço</li>
+            </ul>
+            <a href="html/services.html#ia" class="link-arrow">Saiba mais <svg class="i"><use href="assets/icons.svg#arrow"/></svg></a>
+          </article>
 
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="footer-menu-social">
-                        <a href="https://instagram.com/pedrocampanari01" target="_blank"><img width="40rem"
-                                src="assets/icons/instagram.png"></a>
-                        <a href="https://facebook.com/" target="_blank"><img width="40rem"
-                                src="assets/icons/facebook.png"></a>
-                        <a href="https://linkedin.com/" target="_blank"><img width="40rem"
-                                src="assets/icons/linkedin.png"></a>
-                    </div>
-                </div>
-            </div>
-            <div class="row">
-                <p class="pt-5" style="text-align: center; color: aliceblue; font-weight: 500;">TODOS OS DIREITOS
-                    RESERVADOS! &copy; pedrocampanari</p>
-            </div>
+          <article class="card service-card">
+            <div class="icon-box"><svg class="i"><use href="assets/icons.svg#chip"/></svg></div>
+            <h3 class="h3">IoT e sistemas embarcados</h3>
+            <p>Hardware inteligente: totens, painéis informativos, fechaduras e sensores conectados.</p>
+            <ul class="check-list">
+              <li>ESP32, Arduino e Linux embarcado</li>
+              <li>Software leve para hardware barato</li>
+              <li>Controle remoto e atualização</li>
+            </ul>
+            <a href="html/services.html#iot" class="link-arrow">Saiba mais <svg class="i"><use href="assets/icons.svg#arrow"/></svg></a>
+          </article>
+
+          <article class="card service-card">
+            <div class="icon-box"><svg class="i"><use href="assets/icons.svg#rocket"/></svg></div>
+            <h3 class="h3">Sites que vendem</h3>
+            <p>Landing pages e sites institucionais rápidos, responsivos e prontos para converter.</p>
+            <ul class="check-list">
+              <li>Design moderno e responsivo</li>
+              <li>Carregamento rápido e SEO</li>
+              <li>Botões diretos para WhatsApp</li>
+            </ul>
+            <a href="html/services.html#sites" class="link-arrow">Saiba mais <svg class="i"><use href="assets/icons.svg#arrow"/></svg></a>
+          </article>
         </div>
-    </footer>
+      </div>
+    </section>
 
+    <!-- STATS -->
+    <section class="container" aria-label="Números">
+      <div class="stats" data-reveal="zoom">
+        <div class="stat"><div class="stat-num gradient-text" data-count="40" data-suffix="+">40+</div><div class="stat-label">projetos publicados no GitHub</div></div>
+        <div class="stat"><div class="stat-num gradient-text" data-count="3" data-suffix="+">3+</div><div class="stat-label">instituições atendidas</div></div>
+        <div class="stat"><div class="stat-num gradient-text" data-count="1" data-suffix="º">1º</div><div class="stat-label">lugar mundial · FLL Asia Pacific 2023</div></div>
+        <div class="stat"><div class="stat-num gradient-text" data-count="15" data-suffix="+">15+</div><div class="stat-label">tecnologias em produção</div></div>
+      </div>
+    </section>
 
-    <script src="js/script.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
-        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
-        crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js"
-        integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy"
-        crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
-        crossorigin="anonymous"></script>
+    <!-- CASES -->
+    <section class="section" id="cases">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">Cases reais</span>
+          <h2 class="h2">Problemas reais, <span class="gradient-text">soluções no ar</span></h2>
+          <p class="lead">Uma seleção de projetos que já entreguei ou estou entregando para instituições, eventos e uso próprio.</p>
+        </div>
+
+        <div class="grid grid-3" data-stagger="0.1">
+          <article class="card case-card">
+            <div class="case-media case-media--art art-violet"><span class="case-badge">Sistema web</span><span class="art-icon"><svg class="i"><use href="assets/icons.svg#certificate"/></svg></span></div>
+            <div class="case-body">
+              <h3>Plataforma de certificados</h3>
+              <p>Para um instituto de saúde: a equipe cadastra o treinamento e o sistema gera, envia e valida os certificados de cada participante.</p>
+              <div class="case-result"><svg class="i"><use href="assets/icons.svg#check"/></svg>PDF com QR Code e assinatura eletrônica, envio por e-mail e página pública de validação.</div>
+              <div class="tag-row"><span class="tag">Laravel</span><span class="tag">React</span><span class="tag">MySQL</span><span class="tag">2FA</span></div>
+            </div>
+          </article>
+
+          <article class="card case-card">
+            <div class="case-media case-media--art art-blue"><span class="case-badge">IA + WhatsApp</span><span class="art-icon"><svg class="i"><use href="assets/icons.svg#message"/></svg></span></div>
+            <div class="case-body">
+              <h3>Assistente de IA no WhatsApp</h3>
+              <p>Mensagens, áudios e fotos enviados no WhatsApp são roteados para agentes de IA, que respondem e mandam um resumo toda manhã.</p>
+              <div class="case-result"><svg class="i"><use href="assets/icons.svg#check"/></svg>Atendimento sem abrir o computador, com histórico salvo em banco de dados.</div>
+              <div class="tag-row"><span class="tag">FastAPI</span><span class="tag">Twilio</span><span class="tag">Supabase</span><span class="tag">LLMs</span></div>
+            </div>
+          </article>
+
+          <article class="card case-card">
+            <div class="case-media case-media--art art-cyan"><span class="case-badge">IoT · Saúde pública</span><span class="art-icon"><svg class="i"><use href="assets/icons.svg#monitor"/></svg></span></div>
+            <div class="case-body">
+              <h3>TV Box para painéis da Saúde</h3>
+              <p>Player de quiosque que transforma uma TV Box barata (2 GB de RAM) em painel informativo de campanhas para uma Secretaria de Saúde.</p>
+              <div class="case-result"><svg class="i"><use href="assets/icons.svg#check"/></svg>Hardware de baixo custo reaproveitado, com vídeos em cache e controle remoto.</div>
+              <div class="tag-row"><span class="tag">C++</span><span class="tag">Raylib</span><span class="tag">Linux embarcado</span></div>
+            </div>
+          </article>
+
+          <article class="card case-card">
+            <div class="case-media case-media--art art-green"><span class="case-badge">App desktop + IA</span><span class="art-icon"><svg class="i"><use href="assets/icons.svg#book"/></svg></span></div>
+            <div class="case-body">
+              <h3>Tesseract: estudos conectados</h3>
+              <p>Aplicativo que conecta Google Drive, Classroom e Moodle num só lugar e exporta trabalhos em PDF/DOCX no padrão ABNT.</p>
+              <div class="case-result"><svg class="i"><use href="assets/icons.svg#check"/></svg>Integração com o Claude via MCP e deploy próprio com HTTPS automático.</div>
+              <div class="tag-row"><span class="tag">Electron</span><span class="tag">FastAPI</span><span class="tag">PostgreSQL</span><span class="tag">MCP</span></div>
+            </div>
+          </article>
+
+          <article class="card case-card">
+            <div class="case-media case-media--art art-gold"><span class="case-badge">Automação</span><span class="art-icon"><svg class="i"><use href="assets/icons.svg#activity"/></svg></span></div>
+            <div class="case-body">
+              <h3>Coach de corrida com IA</h3>
+              <p>Coleta as métricas reais do relógio Garmin e gera um treino personalizado todo dia, entregue por e-mail e planilha.</p>
+              <div class="case-result"><svg class="i"><use href="assets/icons.svg#check"/></svg>Rotina 100% automática integrada a Gmail, Google Sheets e Google Agenda.</div>
+              <div class="tag-row"><span class="tag">Python</span><span class="tag">SQLite</span><span class="tag">Google APIs</span></div>
+            </div>
+          </article>
+
+          <article class="card case-card">
+            <div class="case-media case-media--art art-violet"><span class="case-badge">Infra · Evento</span><span class="art-icon"><svg class="i"><use href="assets/icons.svg#server"/></svg></span></div>
+            <div class="case-body">
+              <h3>Auditoria automática de laboratório</h3>
+              <p>Script que entra via SSH em cada máquina da rede e confere se os programas de um evento acadêmico estão instalados e funcionando.</p>
+              <div class="case-result"><svg class="i"><use href="assets/icons.svg#check"/></svg>Horas de verificação manual viraram um relatório consolidado em minutos.</div>
+              <div class="tag-row"><span class="tag">Python</span><span class="tag">SSH</span><span class="tag">Linux</span></div>
+            </div>
+          </article>
+        </div>
+
+        <div class="center mt-3" data-reveal>
+          <a href="html/projects.html" class="btn btn-ghost">Ver todos os projetos <svg class="i"><use href="assets/icons.svg#arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="section section--alt" id="processo">
+      <div class="container">
+        <div class="section-head center" data-reveal>
+          <span class="eyebrow">Como trabalho</span>
+          <h2 class="h2">Do problema ao sistema no ar em <span class="gradient-text">4 etapas</span></h2>
+          <p class="lead">Processo transparente: você acompanha cada entrega e sabe exatamente o que está pagando.</p>
+        </div>
+        <div class="steps" data-stagger="0.12">
+          <article class="card step">
+            <div class="icon-box"><svg class="i"><use href="assets/icons.svg#search"/></svg></div>
+            <h3 class="h3">Diagnóstico</h3>
+            <p>Uma conversa para entender seu processo, onde está o gargalo e o que gera mais resultado.</p>
+          </article>
+          <article class="card step">
+            <div class="icon-box"><svg class="i"><use href="assets/icons.svg#file"/></svg></div>
+            <h3 class="h3">Proposta clara</h3>
+            <p>Escopo, prazo e investimento por escrito. Sem letras miúdas, sem surpresa no meio do caminho.</p>
+          </article>
+          <article class="card step">
+            <div class="icon-box"><svg class="i"><use href="assets/icons.svg#layers"/></svg></div>
+            <h3 class="h3">Entregas por etapa</h3>
+            <p>Você testa versões funcionais desde cedo e ajustamos juntos antes da entrega final.</p>
+          </article>
+          <article class="card step">
+            <div class="icon-box"><svg class="i"><use href="assets/icons.svg#rocket"/></svg></div>
+            <h3 class="h3">No ar e com suporte</h3>
+            <p>Publicação, documentação e treinamento da equipe. O código e os acessos ficam com você.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CREDIBILITY -->
+    <section class="section" id="sobre">
+      <div class="container split">
+        <div data-reveal="left">
+          <div class="photo-frame">
+            <img src="assets/homeImages/foto2.webp" alt="Pedro Campanari com o troféu do Champion's Award no Asia Pacific Open Championship 2023, na Austrália" width="953" height="1071" loading="lazy">
+            <div class="award"><span>🏆</span><span>Champion's Award<small>Austrália · 2023</small></span></div>
+          </div>
+        </div>
+        <div data-reveal="right">
+          <span class="eyebrow">Por que eu</span>
+          <h2 class="h2" style="margin-block:.8rem 1rem">Mentalidade de <span class="text-gold">campeão mundial</span> aplicada ao seu projeto</h2>
+          <p class="lead">Em 2023, com a equipe Eagles (SESI Osvaldo Cruz), conquistei o <strong>Champion's Award no FIRST LEGO League Asia Pacific Open Championship</strong>, na Austrália. Foi ali que aprendi a resolver problemas difíceis com prazo curto, trabalho em equipe e muita engenharia.</p>
+          <p class="muted" style="margin-top:1rem">Hoje curso Engenharia de Computação no IFMS e levo essa mesma disciplina para cada sistema que construo: do microcontrolador à nuvem.</p>
+          <div class="pill-row">
+            <span class="pill">🤖 Robótica</span><span class="pill">🧠 Inteligência artificial</span><span class="pill">☁️ Cloud (AWS)</span><span class="pill">🔐 Segurança</span>
+          </div>
+          <div class="hero-ctas" style="margin:0">
+            <a href="html/about.html" class="btn btn-ghost">Conheça minha trajetória <svg class="i"><use href="assets/icons.svg#arrow"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section--alt" id="faq">
+      <div class="container">
+        <div class="section-head center" data-reveal>
+          <span class="eyebrow">Dúvidas frequentes</span>
+          <h2 class="h2">Antes de começarmos</h2>
+        </div>
+        <div class="faq" data-stagger="0.06">
+          <details>
+            <summary>Quanto custa um projeto?</summary>
+            <div class="faq-body">Depende do escopo. Depois do diagnóstico gratuito, envio uma proposta com valor fechado ou por etapas, para você decidir com segurança.</div>
+          </details>
+          <details>
+            <summary>Quanto tempo leva para ficar pronto?</summary>
+            <div class="faq-body">Uma landing page costuma levar de 1 a 2 semanas. Sistemas e automações são divididos em entregas menores, para você já usar as primeiras partes em poucas semanas.</div>
+          </details>
+          <details>
+            <summary>Atende empresas fora de Três Lagoas?</summary>
+            <div class="faq-body">Sim. Trabalho 100% remoto com reuniões por vídeo e atendo clientes em todo o Brasil.</div>
+          </details>
+          <details>
+            <summary>O código e os dados ficam comigo?</summary>
+            <div class="faq-body">Sim. O código-fonte, os acessos aos servidores e os dados são seus. Entrego tudo documentado para que qualquer desenvolvedor consiga dar continuidade.</div>
+          </details>
+          <details>
+            <summary>E depois da entrega?</summary>
+            <div class="faq-body">Ofereço período de suporte para ajustes e planos de manutenção mensal para quem quer evoluir o sistema continuamente.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-band" data-reveal="zoom">
+          <span class="eyebrow">Vamos conversar</span>
+          <h2 class="h2">Tem uma tarefa repetitiva tomando o tempo da sua equipe? <span class="gradient-text">Vamos automatizar.</span></h2>
+          <p class="lead">Conte o seu desafio em poucas linhas. O diagnóstico inicial é gratuito e sem compromisso.</p>
+          <div class="hero-ctas">
+            <a href="html/contact.html" class="btn btn-primary">Solicitar diagnóstico gratuito <svg class="i"><use href="assets/icons.svg#arrow"/></svg></a>
+            <a href="#" class="btn btn-whats" data-whatsapp data-contact-optional><svg class="i"><use href="assets/icons.svg#whatsapp"/></svg>Chamar no WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a href="index.html" class="brand"><img src="assets/logo-sm.png" alt="" width="40" height="40"><span>Pedro Campanari<small>Software &amp; Automação</small></span></a>
+          <p>Sistemas web, automação com IA e IoT sob medida para empresas e instituições que querem crescer com tecnologia.</p>
+          <div class="socials">
+            <a href="https://github.com/pedrocampanari" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i"><use href="assets/icons.svg#github"/></svg></a>
+            <a href="https://instagram.com/phcampanari" target="_blank" rel="noopener" aria-label="Instagram"><svg class="i"><use href="assets/icons.svg#instagram"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="html/projects.html">Projetos</a></li>
+            <li><a href="html/about.html">Sobre</a></li>
+            <li><a href="html/contact.html">Contato</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Soluções</h4>
+          <ul>
+            <li><a href="html/services.html#web">Sistemas web</a></li>
+            <li><a href="html/services.html#ia">Agentes de IA</a></li>
+            <li><a href="html/services.html#iot">IoT e embarcados</a></li>
+            <li><a href="html/services.html#sites">Sites e landing pages</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contato</h4>
+          <ul>
+            <li><a href="html/contact.html">Solicitar orçamento</a></li>
+            <li data-contact-optional><a href="#" data-whatsapp>WhatsApp</a></li>
+            <li data-contact-optional><a href="#" data-email><span data-email-text>E-mail</span></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Pedro Campanari. Todos os direitos reservados.</span>
+        <span>Feito à mão com HTML, CSS e JavaScript.</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" aria-label="Voltar ao topo"><svg class="i"><use href="assets/icons.svg#arrow-up"/></svg></button>
+  <script src="js/main.js"></script>
 </body>
 
 </html>
